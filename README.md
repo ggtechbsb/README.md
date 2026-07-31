@@ -1,56 +1,102 @@
 # 🚀 GGTech
 
-> Transformando ideias em soluções digitais.
+<div align="center">
 
-Somos uma empresa de tecnologia fundada por **dois desenvolvedores** apaixonados por inovação, design e desenvolvimento de software. Nosso objetivo é criar soluções modernas, rápidas e escaláveis para empresas e empreendedores.
+### Desenvolvendo experiências digitais de alto impacto.
 
-## 💡 O que fazemos
+Criamos aplicações modernas, rápidas e escaláveis, unindo tecnologia, design e interfaces altamente interativas para transformar ideias em produtos digitais.
+
+</div>
+
+---
+
+# 💙 Sobre nós
+
+A **GGTech** é uma empresa de desenvolvimento de software fundada por **Gabriel Amaral** e **Gabriel Dias**.
+
+Somos especializados na criação de aplicações web modernas, combinando desenvolvimento de alta performance com interfaces intuitivas e experiências visuais diferenciadas.
+
+Nosso foco é entregar soluções que unem tecnologia, performance, escalabilidade e design.
+
+---
+
+# 🚀 Serviços
 
 * 🌐 Sites Institucionais
 * 📈 Landing Pages de Alta Conversão
-* ⚙️ Sistemas Web Personalizados
-* 🛒 E-commerce
-* 🤖 Automações
+* 💻 Sistemas Web Personalizados
+* ⚙️ Aplicações Web
 * 🎨 UI/UX Design
-* 📱 Aplicações Responsivas
-* 🔥 Otimização e Performance
+* 📱 Interfaces Responsivas
+* 🚀 Otimização de Performance
+* ✨ Experiências digitais com animações avançadas
 
-## 🛠️ Tecnologias
+---
+
+# 🛠️ Tecnologias
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,nodejs,express,firebase,mongodb,git,github,vscode,figma" />
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,vue,tailwind,firebase,git,github,vscode,figma" />
+
 </p>
 
-## 🚀 Nossa missão
+---
 
-Desenvolver soluções tecnológicas que impulsionem negócios, combinando design moderno, alta performance e excelente experiência para o usuário.
+# ✨ Especialidades
 
-## 📊 GitHub Stats
+* ⚛️ React
+* 🔷 TypeScript
+* 💚 Vue.js
+* 🎨 Tailwind CSS
+* 🔥 Firebase
+* 🎯 Desenvolvimento Front-end
+* 📱 Design Responsivo (Mobile First)
+* ⚡ SEO e otimização de desempenho
+* 🎬 Animações baseadas em rolagem (Scroll-Driven Animations)
+* 🖱️ Microinterações com Hover e Transições Avançadas
+* 🎥 Motion Design para Interfaces
+* 🧩 Animações 3D para Web utilizando bibliotecas como Three.js e React Three Fiber
+* ✨ Experiências interativas com Framer Motion e GSAP
+
+---
+
+# 🎯 Nossa missão
+
+Desenvolver soluções digitais que proporcionem uma excelente experiência ao usuário, utilizando tecnologias modernas, código limpo e interfaces que agreguem valor aos nossos clientes.
+
+---
+
+# 📈 GitHub Stats
 
 <p align="center">
+
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
+
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
-## 🤝 Fundadores
+<p align="center">
 
-* 👨‍💻 Gabriel
-* 👨‍💻 [Nome do segundo fundador]
+<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true"/>
 
-## 📫 Contato
+</p>
 
-📧 [contato@ggtech.com.br](mailto:contato@ggtech.com.br) *(ou seu e-mail)*
+---
 
-🌐 **Em breve:** nosso site oficial.
+# 📬 Contato
+
+📧 **E-mail:** [ggtechbsb@gmail.com](mailto:ggtechbsb@gmail.com)
 
 ---
 
 <div align="center">
 
-### 💙 GGTech
+### GGTech
 
-**Code • Design • Innovation**
+**Code • Innovation • Performance**
 
-*"Tecnologia que transforma ideias em resultados."*
+*"Transformando ideias em soluções digitais de alta performance."*
 
 </div>
